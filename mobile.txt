@@ -1,0 +1,232 @@
+/*
+Définition de BottomNavigationBar
+Le BottomNavigationBar est un widget Flutter qui permet d’afficher une barre de navigation en bas de l’écran afin d’accéder rapidement aux sections principales de l’application.
+
+Changement de page sans rechargement
+La BottomNavigationBar permet de changer de page sans recharger tout l’écran car elle met à jour uniquement le contenu affiché selon l’index sélectionné.
+
+Composants d’un BottomNavigationBarItem
+Un BottomNavigationBarItem est composé principalement d’une icône et d’un label (texte).
+
+Rôle de currentIndex
+La propriété currentIndex indique l’onglet actuellement sélectionné et actif dans la barre de navigation.
+
+Utilisation d’un StatefulWidget
+Un StatefulWidget est nécessaire pour gérer l’état de l’onglet sélectionné et mettre à jour l’interface lors du changement d’onglet.
+
+Différence entre fixed et shifting
+
+fixed : tous les éléments sont visibles avec une taille fixe
+
+shifting : l’élément sélectionné est mis en évidence avec une animation et une couleur différente
+
+Propriétés de personnalisation
+selectedItemColor, unselectedItemColor, iconSize, backgroundColor, type, selectedFontSize
+
+DefaultTabController – TabBar – TabBarView
+
+Rôle du DefaultTabController
+Le DefaultTabController gère la logique et la synchronisation entre les onglets et le contenu affiché.
+
+Relation entre TabBar et TabBarView
+Le TabBar permet de sélectionner un onglet, tandis que le TabBarView affiche le contenu correspondant à l’onglet sélectionné.
+
+Contrainte onglets / vues
+Le nombre d’onglets dans TabBar doit être égal au nombre de widgets enfants dans TabBarView.
+
+Propriétés principales de TabBar
+
+labelColor : couleur de l’onglet sélectionné
+
+unselectedLabelColor : couleur des onglets non sélectionnés
+
+indicatorColor : couleur du soulignement
+
+labelStyle : style du texte des onglets
+
+Rôle du widget Expanded
+Le widget Expanded permet au TabBarView d’occuper tout l’espace restant disponible à l’écran.
+
+ListTile
+
+Définition de ListTile
+ListTile est un widget qui permet de créer facilement des éléments de liste conformes au Material Design.
+
+Avantage de ListTile
+ListTile évite l’utilisation complexe de Row, Column et Container en appliquant automatiquement les règles du Material Design.
+
+Rôle des propriétés
+
+leading : icône à gauche
+
+title : texte principal
+
+subtitle : texte secondaire
+
+trailing : icône à droite
+
+Différence entre onTap et onLongPress
+
+onTap : action lors d’un clic simple
+
+onLongPress : action lors d’un clic prolongé
+
+Effet de selected, enabled et dense
+
+selected : indique si l’élément est sélectionné
+
+enabled : autorise ou non l’interaction
+
+dense : réduit l’espace occupé par l’élément
+
+ListView
+
+Définition de ListView
+ListView est un widget qui permet d’afficher une liste déroulante de widgets.
+
+Direction de défilement par défaut
+La direction de défilement par défaut est verticale.
+
+Types de widgets dans ListView
+Un ListView peut contenir n’importe quel widget, pas seulement des ListTile.
+
+Rôle du dossier images dans pubspec.yaml
+Il permet de déclarer les images afin qu’elles soient accessibles comme ressources dans l’application Flutter.
+
+DataTable
+
+Définition de DataTable
+DataTable est un widget utilisé pour afficher des données sous forme de tableau avec lignes et colonnes.
+
+Rôle des composants
+
+DataColumn : définit les en-têtes de colonnes
+
+DataRow : représente une ligne
+
+DataCell : représente une cellule
+
+Tri des colonnes
+Le tri est implémenté via la propriété onSort du widget DataColumn.
+
+Interaction avec une cellule
+Une cellule peut être rendue interactive en utilisant onTap dans un DataCell.
+
+Drawer
+
+Définition de Drawer
+Le Drawer est un menu latéral permettant la navigation dans une application Flutter.
+
+Quand utiliser un Drawer
+Le Drawer est utilisé lorsqu’il n’y a pas suffisamment d’espace pour afficher des onglets.
+
+Étapes pour créer un Drawer
+
+Créer un Scaffold
+
+Ajouter un Drawer
+
+Ajouter des éléments (ListTile)
+
+Gérer la fermeture du Drawer
+
+Widget utilisé pour les éléments du Drawer
+Le widget le plus utilisé est ListTile.
+
+Rôle du DrawerHeader
+Le DrawerHeader affiche l’en-tête du menu, généralement le titre ou les informations principales.
+
+QCM (sans symboles)
+
+Quel widget est utilisé pour la navigation en bas de l’écran ?
+BottomNavigationBar
+
+Quelle propriété indique l’onglet actuellement sélectionné dans une BottomNavigationBar ?
+currentIndex
+
+Combien d’éléments contient généralement une BottomNavigationBar ?
+3 à 5 éléments
+
+Quel widget permet de synchroniser l’onglet sélectionné avec le contenu affiché ?
+DefaultTabController
+
+Le nombre de widgets dans TabBarView doit être :
+Égal au nombre d’onglets
+
+Quel widget permet de créer facilement un élément de liste respectant le Material Design ?
+ListTile
+
+Quelle propriété permet de gérer un clic long sur un ListTile ?
+onLongPress
+
+Quel widget permet d’afficher une liste déroulante verticale par défaut ?
+ListView
+
+Quel widget est utilisé pour afficher des données sous forme de tableau ?
+DataTable
+
+Quelle classe représente une colonne dans un DataTable ?
+DataColumn
+
+Quel widget permet d’afficher un menu latéral dans une application Flutter ?
+Drawer
+
+Quel widget est généralement utilisé pour afficher les éléments d’un Drawer ?
+ListView
+
+Le Drawer est principalement utilisé lorsque :
+Il n’y a pas suffisamment d’espace pour les onglets
+
+Quel widget est obligatoire pour utiliser un Drawer ?
+Scaffold
+
+Le Material Design est :
+Un design system créé par Google
+
+
+
+////////////
+
+Utiliser Google Maps dans une application Flutter
+
+- Obtenir une clé API Google Maps
+- Dans pubspec.yaml ajouter :
+ dependencies:
+  google_maps_flutter: ^latest
+importer 
+import 'package:google_maps_flutter/google_maps_flutter.dart';
+- Ajouter la clé API dans AndroidManifest.xml ou AppDelegate.swift 
+- d’ajout de la latitude et de la longitude et le (Marker) en Flutter
+
+
+////////////
+
+Installer Firebase dans un projet Flutter: 
+
+- Créer un projet Firebase depuis Firebase Console.
+- Installer Firebase CLI et FlutterFire CLI.
+- Lier Firebase au projet avec flutterfire configure.
+- Ajouter firebase_core dans pubspec.yaml.
+- Initialiser Firebase dans main.dart.
+
+////////////
+
+Firebase Test Lab: est un service de test cloud de Firebase qui permet de tester automatiquement des applications Android et iOS
+
+
+10- Publication d'applications Flutter
+Google Play Stor et Apple Store
+- Step A: Creating your app icons
+- Step B: Adding Splash Screen
+
+
+Publication Android sur Google Play Store
+-Signer l’application numériquement.
+-Créer le fichier key.properties dans le projet Flutter.
+-Vérifier AndroidManifest.xml.
+-Générer le bundle avec flutter build appbundle.
+-Vérifier la version dans pubspec.yaml.
+-Créer un compte développeur Google Play Console (Gmail + 25 USD).
+-Cliquer sur Create Application, donner un nom à l’application.
+-Confirmer la publication : l’application disponible sur Google Play Store.*/
+
